@@ -12,7 +12,7 @@ I build quantitative investment analytics, stochastic/valuation engines, and AI/
 - **AI & Engineering:** Python, SQL, C++, Agentic AI (RAG, LLMs, Python MCP), FastAPI, Streamlit, Azure DevOps, Kubernetes
 
 ### Featured Projects
-- **[cfa-quant-lab](https://github.com/prishant/cfa-quant-lab)** — Interactive TVM, Fixed Income, Equity DCF, Portfolio Frontier, and Black-Scholes-Merton Greeks workbench with tested Python modules, GitHub Actions CI, and a Streamlit UI.
+- **[cfa-quant-lab](https://github.com/prishant/cfa-quant-lab)** ([Live App](https://cfa-quant-lab-rishant.streamlit.app/)) — Interactive TVM, Fixed Income, Equity DCF, Portfolio Frontier, and Black-Scholes-Merton Greeks workbench with tested Python modules, GitHub Actions CI, and a Streamlit UI.
 
 ### Selected Research Publications
 - *Compressed models are NOT miniature versions of large models* — ACM CIKM 2024
