@@ -11,12 +11,8 @@ I build quantitative investment analytics, stochastic/valuation engines, and AI/
 - **Quantitative Finance:** Portfolio optimization, Brinson attribution, risk modeling (VaR/CVaR/stress testing), derivatives pricing & volatility surfaces, DCF & NAV modeling
 - **AI & Engineering:** Python, SQL, C++, Agentic AI (RAG, LLMs, Python MCP), FastAPI, Streamlit, Azure DevOps, Kubernetes
 
-### Featured Projects *(Rolling Out 2027)*
-- **[cfa-quant-lab](https://github.com/prishant/cfa-quant-lab)** — Interactive TVM, Fixed Income, Equity DCF, Portfolio Frontier, and BSM Greeks workbench with unit tests & Streamlit UI
-- `portfolio-attribution-engine` *(planned)* — Black-Litterman, HRP, Risk Parity & Brinson attribution
-- `risk-var-workbench` *(planned)* — VaR/CVaR, EVT, GARCH & macro stress testing
-- `derivatives-vol-lab` *(planned)* — BSM, Trees, Monte Carlo variance reduction, SVI/SABR vol calibration
-- `quant-research-mcp-agent` *(planned)* — LLM + RAG + MCP quant research assistant on public filings & market data
+### Featured Projects
+- **[cfa-quant-lab](https://github.com/prishant/cfa-quant-lab)** — Interactive TVM, Fixed Income, Equity DCF, Portfolio Frontier, and Black-Scholes-Merton Greeks workbench with tested Python modules, GitHub Actions CI, and a Streamlit UI.
 
 ### Selected Research Publications
 - *Compressed models are NOT miniature versions of large models* — ACM CIKM 2024
